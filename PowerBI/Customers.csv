@@ -1,0 +1,41 @@
+CustomerID,CustomerName,Gender,Segment,City,Region
+C001,Suresh Nair,Male,Consumer,Madurai,South
+C002,Deepak Iyer,Male,Consumer,Madurai,South
+C003,Anitha Kumar,Male,Small Business,Chennai,South
+C004,Manoj Patel,Male,Consumer,Kolkata,East
+C005,Suresh Sharma,Male,Corporate,Bhubaneswar,East
+C006,Imran Raj,Female,Corporate,Madurai,South
+C007,Manoj Raj,Female,Consumer,Mumbai,West
+C008,Revathi Das,Male,Small Business,Ahmedabad,West
+C009,Anitha Patel,Male,Consumer,Madurai,South
+C010,Suresh Singh,Female,Consumer,Bengaluru,South
+C011,Vikram Patel,Male,Small Business,Pune,West
+C012,Anitha Sharma,Female,Corporate,Lucknow,North
+C013,Kavya Nair,Female,Consumer,Ahmedabad,West
+C014,Ravi Iyer,Female,Consumer,Delhi,North
+C015,Ravi Nair,Female,Corporate,Lucknow,North
+C016,Suresh Sharma,Male,Small Business,Kolkata,East
+C017,Deepak Iyer,Female,Corporate,Ahmedabad,West
+C018,Ganesh Singh,Male,Consumer,Delhi,North
+C019,Sneha Iyer,Male,Corporate,Chennai,South
+C020,Ganesh Patel,Male,Small Business,Bhubaneswar,East
+C021,Ravi Raj,Female,Corporate,Coimbatore,South
+C022,Arun Patel,Male,Small Business,Jaipur,North
+C023,Ganesh Nair,Male,Corporate,Coimbatore,South
+C024,Ganesh Kumar,Female,Corporate,Lucknow,North
+C025,Lakshmi Patel,Male,Consumer,Madurai,South
+C026,Karthik Raj,Female,Consumer,Lucknow,North
+C027,Nisha Sharma,Female,Small Business,Delhi,North
+C028,Kavya Nair,Female,Corporate,Kolkata,East
+C029,Ganesh Singh,Male,Consumer,Pune,West
+C030,Ravi Kumar,Male,Small Business,Delhi,North
+C031,Karthik Kumar,Male,Consumer,Delhi,North
+C032,Karthik Nair,Female,Small Business,Coimbatore,South
+C033,Kavya Sharma,Female,Consumer,Kolkata,East
+C034,Vikram Raj,Male,Small Business,Bhubaneswar,East
+C035,Pooja Iyer,Female,Small Business,Bhubaneswar,East
+C036,Priya Iyer,Female,Consumer,Madurai,South
+C037,Vikram Singh,Male,Corporate,Delhi,North
+C038,Manoj Nair,Male,Corporate,Jaipur,North
+C039,Kavya Kumar,Male,Consumer,Madurai,South
+C040,Nisha Singh,Male,Corporate,Jaipur,North

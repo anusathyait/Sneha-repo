@@ -1,0 +1,17 @@
+ProductID,ProductName,Category,UnitPrice,UnitCost
+P01,Laptop,Electronics,55000,42000
+P02,Smartphone,Electronics,30000,22000
+P03,Headphones,Electronics,3000,1800
+P04,Smartwatch,Electronics,8000,5200
+P05,Office Chair,Furniture,7500,5000
+P06,Study Desk,Furniture,9500,6500
+P07,Bookshelf,Furniture,6000,4000
+P08,Sofa,Furniture,25000,17000
+P09,Notebook Pack,Stationery,250,120
+P10,Pen Set,Stationery,150,70
+P11,Marker Set,Stationery,300,150
+P12,Desk Organizer,Stationery,600,320
+P13,T-Shirt,Clothing,700,350
+P14,Jeans,Clothing,1800,1000
+P15,Jacket,Clothing,3500,2000
+P16,Sneakers,Clothing,3000,1700
