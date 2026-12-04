@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+   <style>
+    .ball{
+        width: 100px;
+        height: 100px;
+        background-color: aqua;
+        border-radius: 50%;
+        align-items: center;
+        animation: bounce 3s infinite;
+    }
+    .ball2{
+        width: 100px;
+        height: 100px;
+        background-color: aqua;
+        border-radius: 50%;
+        justify-content: center;
+        animation: box 3s infinite;
+    }
+
+    @keyframes bounce
+    {
+        0%{
+            transform: translateY(700px);
+        }
+        50%{
+            transform: translateX(700px);
+        }
+        100%{
+            transform: translateX(300px);
+        }
+    }
+    @keyframes box
+    {
+        0%{
+            transform: translateX(700px);
+        }
+        50%{
+            transform: translateY(700px);
+        }
+        100%{
+            transform: translateX(100px);
+        }
+    }
+    button{
+        height:50px;
+        width:100px;
+        border-radius: 20px;
+        background-color: aquamarine;
+        margin-left: 45%;
+    }
+    button:hover{
+        background-color: blue;
+        color:aliceblue;
+        border:5px solid violet;
+        transition: all 1s ease-in;
+       transform: translateY(40px);
+    }
+   </style>
+</head>
+<body>
+    <div class="ball"></div>
+    <div class="ball2"></div>
+    <button>Welcome</button>
+</body>
+</html>
